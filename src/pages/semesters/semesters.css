@@ -1,0 +1,221 @@
+/* Page layout similar to screenshot */
+.sem-page {
+  background: #f4f6f9;
+  min-height: 100vh;
+  padding: 18px 18px 30px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.sem-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.sem-headings {
+  text-align: right;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.page-subtitle {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Main card with dashed inner box like screenshot */
+.main-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.inner-dashed {
+  height: 520px;
+  border: 1px dashed #d6dbe4;
+  border-radius: 14px;
+  background: #f7f7f7;
+  display: grid;
+  place-items: center;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn-plus {
+  font-size: 18px;
+   background: #1fb36a;
+  line-height: 0;
+}
+
+.btn-primarys {
+    padding:10px;
+    border:#1fb36a;
+    
+  background: #1fb36a;
+  color: #fff;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+/* Modal overlay dims like screenshot */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.45);
+  display: grid;
+  place-items: center;
+  z-index: 999;
+  padding: 18px;
+}
+
+/* Modal box close to screenshot proportions */
+.modal-box {
+  width: min(560px, 96vw);
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+.modal-header {
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 900;
+  color: #111827;
+}
+
+.x-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid #edf0f5;
+  background: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  color: #111827;
+}
+
+/* Form styling like screenshot: roomy fields + rounded */
+.modal-form {
+  padding: 16px 18px 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 900;
+  color: #374151;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 12px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+}
+
+.field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #1fb36a;
+  box-shadow: 0 0 0 4px rgba(31, 179, 106, 0.14);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.mini-note {
+  margin-top: 6px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.mini-note code {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 2px 6px;
+  color: #111827;
+}
+.semesters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.semester-row {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.semester-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.semester-meta {
+  font-size: 12px;
+  color: #6b7280;
+}

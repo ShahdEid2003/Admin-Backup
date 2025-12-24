@@ -1,0 +1,499 @@
+.ex-page{
+  background:#f6f7fb;
+  min-height:100vh;
+  padding:24px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+.ex-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:16px;
+}
+
+.ex-headings .page-title{
+  margin:0;
+  font-size:28px;
+  font-weight:800;
+  color:#111827;
+}
+
+.ex-headings .page-subtitle{
+  margin:6px 0 0;
+  font-size:14px;
+  color:#6b7280;
+}
+
+.ex-btn-primarys{
+  background:#22c55e;
+  color:#fff;
+  border:0;
+  border-radius:14px;
+  padding:10px 14px;
+  font-weight:800;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  box-shadow:0 10px 22px rgba(34,197,94,.25);
+}
+.ex-btn-primarys:active{ transform: translateY(1px); }
+.ex-btn-plus{ font-size:18px; line-height:0; }
+
+.ex-main-card{
+  background:#fff;
+  border:1px solid #eef2f7;
+  border-radius:18px;
+  padding:18px;
+  min-height:420px;
+}
+
+.ex-inner-dashed{
+  height:300px;
+  border-radius:16px;
+  border:2px dashed #e5e7eb;
+  background:#fafafa;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#6b7280;
+  font-weight:700;
+  text-align:center;
+  padding:20px;
+}
+
+/* Modal */
+.ex-modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(17,24,39,.55);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  z-index:9999;
+}
+
+.ex-modal-box {
+  width: min(760px, 100%);
+  max-height: 90vh; 
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.25);
+  overflow-y: auto;
+  padding-bottom: 16px; 
+}
+
+.ex-modal-header{
+  padding:16px;
+  border-bottom:1px solid #eef2f7;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.ex-modal-header h2{
+  margin:0;
+  font-size:18px;
+  font-weight:900;
+  color:#111827;
+}
+
+.ex-x-btn{
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  border:1px solid #e5e7eb;
+  background:#fff;
+  cursor:pointer;
+  font-size:18px;
+  line-height:0;
+}
+
+.ex-modal-form{ padding:16px; }
+
+.ex-row-2{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+}
+@media (max-width:640px){
+  .ex-row-2{ grid-template-columns:1fr; }
+}
+
+.ex-field{ margin-bottom:12px; }
+.ex-field label{
+  display:block;
+  font-size:13px;
+  font-weight:800;
+  color:#374151;
+  margin-bottom:6px;
+}
+.ex-field input,
+.ex-field select{
+  width:100%;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:12px;
+  outline:none;
+  font-size:14px;
+  background:#fff;
+}
+.ex-field input:focus,
+.ex-field select:focus{
+  border-color:#86efac;
+  box-shadow:0 0 0 4px rgba(34,197,94,.12);
+}
+
+.ex-error-text{
+  margin-top:8px;
+  background:#fef2f2;
+  border:1px solid #fecaca;
+  color:#991b1b;
+  border-radius:12px;
+  padding:10px;
+  font-weight:700;
+  font-size:13px;
+}
+
+/* Choices */
+.ex-choices-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin:10px 0 6px;
+}
+.ex-choices-title{
+  font-weight:900;
+  color:#111827;
+}
+.ex-add-choice{
+  border:0;
+  background:transparent;
+  color:#16a34a;
+  font-weight:900;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.ex-mini-plus{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:26px;
+  height:26px;
+  border-radius:10px;
+  border:1px solid #dcfce7;
+  background:#f0fdf4;
+}
+
+.ex-choices-list{ display:flex; flex-direction:column; gap:10px; }
+
+.ex-choice-row{
+  display:grid;
+  grid-template-columns: 1fr 48px 48px;
+  gap:10px;
+  align-items:center;
+}
+
+.ex-choice-input{
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:12px;
+  font-size:14px;
+  outline:none;
+}
+.ex-choice-input:focus{
+  border-color:#86efac;
+  box-shadow:0 0 0 4px rgba(34,197,94,.12);
+}
+
+.ex-correct-btn,
+.ex-remove-btn{
+  height:44px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:900;
+  border:1px solid #e5e7eb;
+  background:#fff;
+}
+.ex-correct-btn.active{
+  border-color:#22c55e;
+  background:#22c55e;
+  color:#fff;
+}
+.ex-remove-btn:disabled{
+  opacity:.45;
+  cursor:not-allowed;
+}
+
+.ex-correct-hint{
+  margin-top:8px;
+  color:#6b7280;
+  font-size:12px;
+  font-weight:700;
+  text-align:center;
+}
+
+.ex-modal-actions{
+  display:flex;
+  gap:10px;
+  margin-top:14px;
+}
+
+.ex-btn{
+  border-radius:12px;
+  padding:10px 14px;
+  font-weight:900;
+  cursor:pointer;
+  border:1px solid transparent;
+}
+.ex-btn-primary{
+  background:#22c55e;
+  color:#fff;
+  border-color:#22c55e;
+}
+.ex-btn-outline{
+  background:#fff;
+  border-color:#e5e7eb;
+  color:#111827;
+}
+.ex-btn-primary:disabled{
+  opacity:.55;
+  cursor:not-allowed;
+}
+/* ====== New Exercises Card Design (no id/name, no buttons) ====== */
+
+.ex-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+@media (max-width:900px){
+  .ex-grid{ grid-template-columns:1fr; }
+}
+
+.ex-card{
+  border:1px solid #eef2f7;
+  border-radius:18px;
+  background:#fff;
+  padding:16px;
+  transition: 0.18s ease;
+  box-shadow: 0 6px 18px rgba(17,24,39,0.05);
+}
+.ex-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(17,24,39,0.08);
+}
+
+.ex-card-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:12px;
+}
+
+.ex-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:6px 12px;
+  border-radius:999px;
+  background:#111827;
+  color:#fff;
+  font-weight:900;
+  font-size:12px;
+  letter-spacing:0.2px;
+}
+
+.ex-title{
+  margin:0;
+  font-size:16px;
+  font-weight:900;
+  color:#111827;
+  line-height:1.35;
+}
+
+.ex-desc{
+  margin-top:8px;
+  color:#6b7280;
+  font-size:13px;
+  line-height:1.7;
+  min-height:46px;
+}
+
+.ex-divider{
+  margin-top:12px;
+  height:1px;
+  background:#eef2f7;
+}
+
+.ex-footer{
+  margin-top:12px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.ex-footer-left,
+.ex-footer-right{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+/* small tags instead of buttons */
+.ex-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid #e5e7eb;
+  background:#f9fafb;
+  color:#374151;
+  font-size:12px;
+  font-weight:800;
+}
+
+.ex-tag.primary{
+  border-color: rgba(17,24,39,0.18);
+  background: rgba(17,24,39,0.06);
+  color:#111827;
+}
+
+.ex-tag.muted{
+  border-color:#eef2f7;
+  background:#fff;
+  color:#6b7280;
+}
+
+/* loading + empty */
+.ex-skeleton{
+  border-radius:18px;
+  border:1px solid #eef2f7;
+  background: linear-gradient(90deg,#f3f4f6 0%,#f9fafb 50%,#f3f4f6 100%);
+  background-size:200% 100%;
+  animation: shimmer 1.3s infinite;
+  height:120px;
+}
+@keyframes shimmer{
+  0%{ background-position:200% 0; }
+  100%{ background-position:-200% 0; }
+}
+
+.ex-empty{
+  padding:16px;
+  border-radius:14px;
+  border:1px dashed #e5e7eb;
+  background:#f9fafb;
+  color:#6b7280;
+  font-weight:800;
+}
+/* زر تحديد الإجابة الصحيحة */
+.correct-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #cbd5e1;
+  background-color: #fff;
+  color: #64748b;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.correct-btn:hover:not(:disabled) {
+  border-color: #22c55e;
+  color: #22c55e;
+  background-color: #f0fdf4;
+}
+
+/* عند اختيارها كإجابة صحيحة */
+.correct-btn.active {
+  background-color: #22c55e;
+  border-color: #22c55e;
+  color: #fff;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+}
+
+/* زر الحذف */
+.remove-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #fecaca;
+  background-color: #fff;
+  color: #ef4444;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remove-btn:hover:not(:disabled) {
+  background-color: #fee2e2;
+  border-color: #ef4444;
+}
+
+/* حالة التعطيل */
+.correct-btn:disabled,
+.remove-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.add-choice {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 2px dashed #cbd5e1;
+  background-color: #f8fafc;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.add-choice:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #4338ca;
+}
+
+
+.mini-plus {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #6366f1;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.add-choice:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
